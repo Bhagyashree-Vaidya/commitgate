@@ -15,6 +15,18 @@ Measured locally via `python3 evals/run_benchmark.py` across 20 clean multi-step
 | **p95 Proxy Overhead** | -- | **0.14 ms** |
 | **CUPED Variance Reduction** | -- | **42.3%** |
 
+![CommitGate 50-Scenario Benchmark](docs/benchmark_chart.svg)
+
+## Live FastAPI + SQLite Demo
+
+Run the 3-scenario transactional SQLite walkthrough:
+
+```bash
+PYTHONPATH=src:. python3 examples/cli_demo.py
+# Or start the live FastAPI server:
+PYTHONPATH=src:. uvicorn examples.demo_server:app --reload
+```
+
 ## Architecture
 
 ```mermaid
